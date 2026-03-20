@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flight Journey</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body class="mapPage">
+
+<div class="mapContainer">
+
+<svg class="flightSVG" viewBox="0 0 800 600">
+
+    <path id="flightPath"
+d="M 480 290 Q 400 120 310 200"
+fill="none"
+stroke="#ff6f9f"
+stroke-width="3"/>
+
+</svg>
+
+    <img src="india-map.svg" class="map">
+
+    <!-- Markers -->
+    <div class="marker wb">
+        <span>West Bengal</span>
+    </div>
+
+    <div class="marker delhi">
+        <span>Delhi</span>
+    </div>
+<div class="planeWrap">
+    <img src="plane.png" class="plane">
+    <img src="body.png" class="body">
+    <img src="face.png" class="face">
+</div>
+
+    <button class="launchBtn">LAUNCH</button>
+<div class="finalMessage" id="finalMessage">
+    I ❤️ you. You got this!! 👊🏻
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
